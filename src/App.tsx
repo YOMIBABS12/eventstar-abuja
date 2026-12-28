@@ -73,12 +73,70 @@ export default function App() {
           </div>
         </section>
 
+        
+        <section className="stats" aria-label="EventStar at a glance">
+          <div className="stat"><strong>Est. 2022</strong><span>Planning celebrations since 20 July 2022</span></div>
+          <div className="stat"><strong>Abuja</strong><span>Based in Abuja, available nationwide</span></div>
+          <div className="stat"><strong>6</strong><span>Event types, weddings to corporate</span></div>
+          <div className="stat"><strong>3</strong><span>Services, planning, coordination, consultation</span></div>
+        </section>
+
         <section className="section about">
           <p className="eyebrow dark">About EventStar</p>
           <h2>Your event deserves vibes, not stress</h2>
           <p>EventStar is an Abuja event planning studio, established in 2022, curating unforgettable moments for weddings, birthdays, luxury showers, soirees, and corporate events. Every celebration deserves thoughtful planning and seamless execution, and we turn ideas into beautifully executed moments with intentional planning and attention to detail.</p>
           <p>From luxe weddings to dreamy showers and corporate gatherings, wherever you are, we are ready to sprinkle the sparkle. Based in Abuja, available to travel nationwide.</p>
           <div className="chips">{eventTypes.map((t) => <span className="chip" key={t}>{t}</span>)}</div>
+        </section>
+
+        
+        <section className="section" id="archive">
+          <p className="eyebrow dark">Selected work</p>
+          <h2>An archive of unforgettable nights</h2>
+          <p className="muted">Sample event concepts showing how EventStar celebrations will be presented. Real event photos, names, and dates will replace these with the owner.</p>
+          <div className="cases">
+            <article className="case">
+              <img src={img('photo-1519167758481-83f550bb49b3')} alt="Sample luxury wedding concept" loading="lazy" />
+              <div className="case-body"><p className="case-meta">Sample concept · Wedding · Abuja</p>
+                <h3>The Golden Abuja Wedding</h3>
+                <p>A luxe celebration planned from vision to final toast, thoughtful details, seamless coordination, and a room that sparkles in every photo.</p>
+                <a className="btn btn-gold btn-small" href="#book">Plan a wedding like this</a></div>
+            </article>
+            <article className="case">
+              <img src={img('photo-1530103862676-de8c9debad1d')} alt="Sample birthday celebration concept" loading="lazy" />
+              <div className="case-body"><p className="case-meta">Sample concept · Birthday · Abuja</p>
+                <h3>The Milestone Birthday</h3>
+                <p>Joyful, personal, and stress free for the celebrant. We handle vendors and timing, you take the photos and enjoy your people.</p>
+                <a className="btn btn-gold btn-small" href="#book">Plan my birthday</a></div>
+            </article>
+            <article className="case">
+              <img src={img('photo-1511578314322-379afb476865')} alt="Sample corporate event concept" loading="lazy" />
+              <div className="case-body"><p className="case-meta">Sample concept · Corporate · Nationwide</p>
+                <h3>The Corporate Gala Night</h3>
+                <p>Polished, professional, and memorable for guests and sponsors, flawless execution from guest arrival to closing remarks.</p>
+                <a className="btn btn-gold btn-small" href="#book">Plan a corporate event</a></div>
+            </article>
+          </div>
+        </section>
+
+        <section className="section">
+          <p className="eyebrow dark">Concept and styling</p>
+          <h2>We design the feeling first</h2>
+          <p className="muted" style={{ maxWidth: 760 }}>Every EventStar celebration starts with a concept, colours, mood, and the story your guests will feel when they walk in. Then we plan, source, and coordinate every detail around it. Sample mood board below.</p>
+          <div className="mood">
+            <img src={img('photo-1464366400600-7168b8af9bc3', 900)} alt="Sample table styling mood" loading="lazy" />
+            <img src={img('photo-1527529482837-4698179dc6ce', 900)} alt="Sample party details mood" loading="lazy" />
+            <img src={img('photo-1540575467063-178a50c2df87', 900)} alt="Sample corporate mood" loading="lazy" />
+          </div>
+        </section>
+
+        <section className="section">
+          <div className="quote-band">
+            <p className="eyebrow">Client stories</p>
+            <h2>The lines we will keep close</h2>
+            <p>Real client words will live here. EventStar, send us your favourite client feedback and event photos, and this section becomes your strongest proof.</p>
+            <a className="btn btn-gold" href="#book">Start planning</a>
+          </div>
         </section>
 
         <section className="section" id="services">
